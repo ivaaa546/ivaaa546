@@ -109,14 +109,6 @@ Framework para **Spec-Driven Development** orientado a agentes de IA y generaci�
 
 ---
 
-### 🛒 Go Veny
-
-Plataforma SaaS enfocada en comercio electrónico y gestión de negocios.
-
-**Tecnologías:** Next.js · Prisma · PostgreSQL
-
----
-
 ### 🤖 CRM Inteligente
 
 Sistema CRM con automatización mediante IA, WhatsApp y agentes inteligentes.
